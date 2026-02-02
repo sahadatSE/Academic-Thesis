@@ -1,0 +1,37 @@
+{
+  "selection_rule": "best validation F1 (train/val split), then single test evaluation",
+  "best_candidate": {
+    "model": "grad_boost",
+    "C": NaN,
+    "class_weight": "n/a",
+    "val_f1": 0.85,
+    "val_precision": 0.8717948717948718,
+    "val_recall": 0.8292682926829268,
+    "val_accuracy": 0.8518518518518519,
+    "val_roc_auc": 0.901219512195122,
+    "best_threshold": 0.35
+  },
+  "test_metrics": {
+    "accuracy": 0.8148148148148148,
+    "precision": 0.8378378378378378,
+    "recall": 0.775,
+    "f1": 0.8051948051948052,
+    "roc_auc": 0.9030487804878049,
+    "threshold": 0.35
+  },
+  "n_total": 402,
+  "n_train_full": 321,
+  "n_test": 81,
+  "features": [
+    "sbert_cosine_similarity",
+    "len_ratio",
+    "token_jaccard",
+    "char_similarity",
+    "unique_token_ratio_a",
+    "unique_token_ratio_b",
+    "punct_change",
+    "digit_change",
+    "token_len_a",
+    "token_len_b"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "n_total": 402,
+  "n_train": 321,
+  "n_test": 81,
+  "test_size": 0.2,
+  "model": "hybrid_logistic_regression",
+  "features": [
+    "sbert_cosine_similarity",
+    "len_ratio",
+    "token_jaccard",
+    "char_similarity",
+    "unique_token_ratio_a",
+    "unique_token_ratio_b",
+    "punct_change",
+    "digit_change",
+    "token_len_a",
+    "token_len_b"
+  ],
+  "accuracy": 0.8271604938271605,
+  "precision": 0.8421052631578947,
+  "recall": 0.8,
+  "f1": 0.8205128205128205,
+  "roc_auc": 0.899390243902439
+}
