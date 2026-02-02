@@ -1,0 +1,21 @@
+project:
+  name: AI-Shield
+  seed: 42
+
+paths:
+  data_raw: data/raw/ai_plagiarism/dataset.csv
+  data_processed: data/processed
+  outputs: outputs
+
+dataset:
+  text_a: Original_Text
+  text_b: suspicious_Text
+  label: Label
+
+sbert:
+  model_name: sentence-transformers/all-MiniLM-L6-v2
+  batch_size: 16
+
+classifier:
+  type: logistic_regression
+  test_size: 0.2
